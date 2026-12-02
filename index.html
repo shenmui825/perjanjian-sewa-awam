@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perjanjian Sewa Rumah – Sri Tanjung 1</title>
+<style>
+:root{--bg:#0b1220;--bg2:#141d33;--garis:#26334f;--ink:#eaf0ff;--abu:#8fa0c4;--emas:#e6b85c;--emas2:#d9a23c;--merah:#ff6b6b;--hijau:#3ecf8e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100vh}
+.hero{padding:34px 22px 20px;text-align:left;max-width:680px;margin:0 auto}
+.hero .ico{display:none}
+.hero:before{content:"PERJANJIAN SEWA";display:block;color:var(--emas);font-size:.72rem;letter-spacing:3px;font-weight:700;margin-bottom:6px}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:1.7rem;font-weight:700;line-height:1.15}
+.hero p{color:var(--abu);font-size:.88rem;margin-top:6px}
+.main{max-width:680px;margin:0 auto 40px;padding:0 16px}
+.steps{display:flex;justify-content:space-between;gap:6px;margin-bottom:16px}
+.st{flex:1;text-align:center;font-size:.7rem;color:var(--abu);position:relative;padding-top:12px}
+.st:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;border-radius:2px;background:var(--garis)}
+.st b{display:none}
+.st.on{color:var(--emas);font-weight:700}.st.on:before{background:var(--emas)}.st.ok:before{background:var(--emas2);opacity:.6}.st.ok{color:var(--abu)}
+.kad{background:var(--bg2);border:1px solid var(--garis);border-radius:20px;padding:22px 18px;margin-bottom:14px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.kad h2{font-family:Georgia,serif;font-size:1.25rem;margin-bottom:4px}
+.kad .sub{color:var(--abu);font-size:.88rem;margin-bottom:18px}
+.pane{display:none;animation:in .3s ease}.pane.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fg{margin-bottom:14px}
+.fg label{display:block;font-weight:600;font-size:.82rem;margin-bottom:6px;color:#c9d5f2}
+.fg input{width:100%;font:inherit;font-size:1rem;padding:13px 14px;border:1px solid var(--garis);border-radius:12px;background:#0f1729;color:var(--ink);transition:.15s;color-scheme:dark}
+.fg input::placeholder{color:#5a6a8f}
+.fg input:focus{outline:none;border-color:var(--emas);box-shadow:0 0 0 3px rgba(230,184,92,.2)}
+.fg input.ralat{border-color:var(--merah);background:#2a1620}
+.fg .tip{font-size:.76rem;color:var(--abu);margin-top:4px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tl{border-left:2px solid var(--garis);margin:6px 0 20px 8px;padding-left:18px}
+.tl div{position:relative;margin-bottom:14px;font-size:.88rem;color:var(--abu)}
+.tl div:before{content:"";position:absolute;left:-25px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--emas);box-shadow:0 0 0 4px rgba(230,184,92,.18)}
+.tl b{display:block;color:var(--ink);font-size:1rem}.tl b.emas{color:var(--emas)}
+.chips,.chip{display:none}
+.kira{background:rgba(230,184,92,.08);border:1px solid rgba(230,184,92,.35);border-radius:14px;padding:13px 14px;font-size:.86rem;margin:4px 0 6px;color:#d9e1f7}
+.kira .tot{font-size:1.45rem;font-weight:800;color:var(--emas);font-family:Georgia,serif}
+.btns{display:flex;gap:10px;margin-top:20px}
+.btn{flex:1;border:0;border-radius:14px;padding:15px 10px;font:inherit;font-weight:700;font-size:1rem;cursor:pointer;transition:.15s}
+.btn:active{transform:scale(.98)}
+.p{background:linear-gradient(135deg,#f0c76e,var(--emas2));color:#2a1d00;box-shadow:0 8px 20px rgba(217,162,60,.25)}
+.g{background:#1d2845;color:var(--ink);flex:.5}
+.wa{background:#25d366;color:#053b1a}
+.pdf{background:#fff;color:#0b1220}
+details{border:1px solid var(--garis);border-radius:14px;margin-bottom:10px;background:#0f1729;overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:14px;font-weight:700;display:flex;align-items:center;gap:10px;font-size:.95rem}
+summary::-webkit-details-marker{display:none}
+summary .e{font-size:1.2rem}
+summary:after{content:"＋";margin-left:auto;color:var(--emas);font-size:1.1rem}
+details[open] summary:after{content:"－"}
+details[open]{border-color:rgba(230,184,92,.55)}
+details .bd{padding:0 14px 13px;font-size:.92rem;color:#c9d5f2}
+details .bd b{color:#fff}
+details ul{padding-left:20px}details li{margin-bottom:6px}
+.bukasemua{background:none;border:0;color:var(--emas);font-weight:600;font-size:.85rem;cursor:pointer;margin:-6px 0 12px;padding:0}
+.setuju{display:flex;gap:12px;align-items:flex-start;background:rgba(230,184,92,.08);border:1px solid rgba(230,184,92,.4);border-radius:14px;padding:14px;margin-top:8px;font-weight:600;font-size:.92rem;cursor:pointer}
+.setuju input{width:22px;height:22px;margin-top:1px;accent-color:var(--emas2);flex:none}
+.setuju.ralat{border-color:var(--merah);background:#2a1620}
+.sig{margin-bottom:18px}
+.sig .lbl{font-weight:700;font-size:.92rem;margin-bottom:7px;display:flex;justify-content:space-between;align-items:center}
+.sig .lbl small{font-weight:400;color:var(--abu)}
+.sig canvas{width:100%;height:150px;border:2px dashed #4a5b82;border-radius:14px;background:#f7f4ec;touch-action:none;display:block;cursor:crosshair}
+.sig canvas.ralat{border-color:var(--merah)}
+.sig .clr{margin-top:7px;font:inherit;font-size:.8rem;background:none;border:1px solid var(--garis);border-radius:8px;padding:5px 12px;cursor:pointer;color:var(--abu)}
+.msg{color:var(--merah);font-size:.86rem;font-weight:600;margin-top:10px;display:none}
+.ok{text-align:center}
+.ok .tick{width:72px;height:72px;margin:0 auto 12px;border-radius:50%;background:linear-gradient(135deg,#f0c76e,var(--emas2));color:#2a1d00;font-size:2.2rem;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(217,162,60,.35)}
+.ringkas{text-align:left;margin:14px 0;border:1px solid var(--garis);border-radius:14px;overflow:hidden}
+.ringkas div{display:flex;justify-content:space-between;gap:10px;padding:11px 14px;font-size:.9rem;border-bottom:1px solid var(--garis)}
+.ringkas div:last-child{border:0}.ringkas span{color:var(--abu)}.ringkas b{text-align:right}
+.ringkas div:nth-child(5) b{color:var(--emas);font-size:1.05rem}
+.nota{font-size:.8rem;color:var(--abu);margin-top:12px}
+
+/* butang menarik */
+.btns{gap:12px;margin-top:24px}
+.btn{position:relative;overflow:hidden;border-radius:16px;padding:16px 14px;font-size:1rem;letter-spacing:.2px;display:flex;align-items:center;justify-content:center;gap:8px;transition:transform .15s,box-shadow .2s,filter .2s;-webkit-tap-highlight-color:transparent}
+.btn:hover{filter:brightness(1.07);transform:translateY(-2px)}
+.btn:active{transform:translateY(1px) scale(.985)}
+.p{background:linear-gradient(180deg,#f7d98a 0%,#e6b85c 45%,#d19a2e 100%);color:#2a1d00;box-shadow:0 10px 24px rgba(217,162,60,.35),inset 0 1px 0 rgba(255,255,255,.55),inset 0 -2px 0 rgba(120,80,0,.25);text-shadow:0 1px 0 rgba(255,255,255,.35)}
+.p:before,.wa:before{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:kilat 3.4s ease-in-out infinite}
+@keyframes kilat{0%,60%{left:-70%}100%{left:130%}}
+.p:hover:after{transform:translateX(4px)}
+.g{background:rgba(255,255,255,.04);color:#c9d5f2;border:1.5px solid #3a4a72;box-shadow:none;flex:.55}
+.g:hover{border-color:var(--emas);color:#fff;background:rgba(230,184,92,.08)}
+.wa{background:linear-gradient(180deg,#3ee27a 0%,#25d366 50%,#1aae52 100%);color:#04301a;box-shadow:0 10px 24px rgba(37,211,102,.32),inset 0 1px 0 rgba(255,255,255,.5)}
+.pdf{background:linear-gradient(180deg,#ffffff,#e9eefb);color:#0b1220;border:1.5px solid rgba(230,184,92,.7);box-shadow:0 8px 20px rgba(0,0,0,.35),inset 0 -2px 0 rgba(0,0,0,.08)}
+.ok .btns .btn{width:100%}
+@media(prefers-reduced-motion:reduce){.p:before,.wa:before{animation:none}.btn{transition:none}}
+/* dokumen formal: hanya untuk cetakan */
+#dokumen{display:none}
+@media(max-width:480px){.row2{grid-template-columns:1fr}.hero h1{font-size:1.25rem}}
+@media print{
+  body{background:#fff;font-family:Georgia,"Times New Roman",serif}
+  .hero,.main{display:none!important}
+  #dokumen{display:block;font-size:11pt;line-height:1.55;color:#000}
+  #dokumen h1{text-align:center;font-size:15pt;letter-spacing:1px;margin-bottom:14px}
+  #dokumen h2{font-size:11pt;margin:14px 0 4px}
+  #dokumen p,#dokumen li{margin-bottom:6px;text-align:justify}
+  #dokumen ul{padding-left:20px}
+  #dokumen .pal{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:18px;page-break-inside:avoid}
+  #dokumen .pal img{height:70px;display:block;margin-bottom:2px}
+  #dokumen .pal .gar{border-top:1px solid #000;padding-top:3px}
+  @page{size:A4;margin:16mm}
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>Perjanjian Sewa Rumah</h1>
+  <p>No. 1-1-7, Apartment Sri Tanjung 1, Bandar Baru Bangi</p>
+</div>
+
+<div class="main">
+  <div class="steps" id="steps">
+    <div class="st on"><b>1</b>Maklumat</div>
+    <div class="st"><b>2</b>Terma</div>
+    <div class="st"><b>3</b>Tandatangan</div>
+    <div class="st"><b>4</b>Siap</div>
+  </div>
+
+  <!-- LANGKAH 1 -->
+  <section class="pane on kad" data-p="0">
+    <h2>Maklumat penyewa</h2>
+    <p class="sub">Isi maklumat anda. Tarikh tamat dan jumlah bayaran dikira automatik.</p>
+    <div class="fg"><label for="namaPenyewa">Nama penuh (seperti dalam K/P)</label><input id="namaPenyewa" type="text" autocomplete="name" placeholder="Contoh: Ali Bin Abu" data-wajib></div>
+    <div class="fg"><label for="icPenyewa">No. kad pengenalan</label><input id="icPenyewa" type="text" inputmode="numeric" maxlength="14" placeholder="000000-00-0000" data-wajib><div class="tip">Tanda “-” ditambah automatik.</div></div>
+    <div class="row2">
+      <div class="fg"><label for="mula">Tarikh mula sewa</label><input id="mula" type="date" data-wajib></div>
+      <div class="fg"><label for="tarikhPerjanjian">Tarikh perjanjian</label><input id="tarikhPerjanjian" type="date" data-wajib></div>
+    </div>
+    <div class="tl"><div>Mula sewa<b id="tlMula">—</b></div><div>Tamat sewa (12 bulan)<b id="tlTamat">—</b></div><div>Sewa bulanan<b class="emas" id="cSewa"></b></div></div>
+    <div class="row2">
+      <div class="fg"><label for="adv">Pendahuluan dibayar (RM)</label><input id="adv" type="number" inputmode="numeric" min="0" placeholder="Kosongkan jika tiada"></div>
+      <div class="fg"><label for="advTarikh">Tarikh bayar pendahuluan</label><input id="advTarikh" type="date"></div>
+    </div>
+    <div class="kira" id="kiraBox">Bayaran bersama sewa bulan pertama: —</div>
+    <p class="msg" id="msg0"></p>
+    <div class="btns"><button class="btn p" data-next type="button">Seterusnya →</button></div>
+  </section>
+
+  <!-- LANGKAH 2 -->
+  <section class="pane kad" data-p="1">
+    <h2>Baca terma perjanjian</h2>
+    <p class="sub">Tekan setiap tajuk untuk membaca. Sila baca semua sebelum bersetuju.</p>
+    <button class="bukasemua" type="button" id="bukaSemua">Buka semua</button>
+
+    <details><summary><span class="e">📍</span>1. Maklumat rumah</summary><div class="bd">Tuan Rumah (<b>Mohammad Fauzi Bin Abdul Rahman</b>) bersetuju menyewakan kepada Penyewa rumah di <b>No. 1-1-7, Apartment Sri Tanjung 1, Seksyen 7, Bandar Baru Bangi, Selangor.</b></div></details>
+    <details><summary><span class="e">📅</span>2. Tempoh sewaan</summary><div class="bd">Tempoh sewaan <b>12 bulan</b>, bermula <b class="bTarikh">—</b> hingga <b class="bTamat">—</b>.</div></details>
+    <details><summary><span class="e">💰</span>3. Deposit, sewa &amp; pembayaran</summary><div class="bd"><ul>
+      <li>Deposit sewa <b class="bRm1"></b> (1 bulan sewa) dan deposit utiliti <b class="bRm2"></b>.</li>
+      <li>Deposit dipulangkan selepas tempoh sewaan tamat jika tiada tunggakan utiliti, kerosakan atau masalah lain.</li>
+      <li>Sewa bulanan <b class="bRm1"></b>, dibayar pada <b>hari ke-3 setiap awal bulan</b> melalui tunai atau pindahan bank.</li>
+      <li>Butiran akaun bank akan diberikan oleh Tuan Rumah secara berasingan melalui WhatsApp.</li>
+      <li>Nyatakan bulan bayaran (cth: Mei, Jun, Julai) pada ruangan “reference” semasa transaksi.</li>
+      <li id="advLi"></li>
+    </ul></div></details>
+    <details><summary><span class="e">🧹</span>4. Penjagaan rumah &amp; larangan</summary><div class="bd"><ul>
+      <li>Dilarang memaku atau menebuk lubang pada dinding.</li>
+      <li>Dilarang membuat ubah suai tanpa kebenaran bertulis.</li>
+      <li>Pemasangan unit penyaman udara (aircond), tambahan pendawaian elektrik dan sebarang pemasangan lain hendaklah mendapat persetujuan Tuan Rumah terlebih dahulu.</li>
+      <li>Dilarang menyewakan semula kepada pihak lain.</li>
+      <li>Penyewa memastikan rumah sentiasa bersih dan teratur.</li>
+      <li>Kerosakan akibat kelalaian Penyewa dibaiki atau diganti dengan kos Penyewa.</li>
+    </ul></div></details>
+    <details><summary><span class="e">💡</span>5. Bil utiliti</summary><div class="bd">Penyewa membayar semua bil elektrik, air dan Indah Water sepanjang tempoh sewaan.<ul style="margin-top:8px"><li>No. akaun TNB: <b>220070002407</b></li><li>No. akaun Syabas: <b>6202291000</b></li><li>No. akaun Indah Water: <b>11250045152</b></li><li>Penama akaun: Mohammad Fauzi Bin Abdul Rahman</li></ul>Caj penyelenggaraan bangunan ditanggung oleh Tuan Rumah.</div></details>
+    <details><summary><span class="e">📝</span>6. Penamatan perjanjian</summary><div class="bd">Jika ingin menamatkan perjanjian lebih awal, Penyewa perlu memberi <b>notis bertulis 1 bulan</b> lebih awal.</div></details>
+    <details><summary><span class="e">🔑</span>7. Pemeriksaan &amp; pemulangan kunci</summary><div class="bd">Pemeriksaan rumah dibuat bersama sebelum keluar. Kunci dipulangkan selepas pemeriksaan.</div></details>
+    <details><summary><span class="e">🤝</span>8. Lain-lain</summary><div class="bd">Sebarang pertikaian diselesaikan secara rundingan bersama dengan baik antara kedua-dua pihak.</div></details>
+
+    <label class="setuju" id="setujuBox"><input type="checkbox" id="setuju"> Saya telah membaca dan bersetuju dengan semua terma perjanjian ini.</label>
+    <p class="msg" id="msg1"></p>
+    <div class="btns"><button class="btn g" data-prev type="button">← Kembali</button><button class="btn p" data-next type="button">Seterusnya →</button></div>
+  </section>
+
+  <!-- LANGKAH 3 -->
+  <section class="pane kad" data-p="2">
+    <h2>Tandatangan</h2>
+    <p class="sub">Conteng tandatangan anda dalam kotak dengan jari.</p>
+    <div class="sig">
+      <div class="lbl">Penyewa <small id="sigNamaP"></small></div>
+      <canvas id="sigP"></canvas>
+      <button class="clr" data-clear="sigP" type="button">Padam &amp; cuba semula</button>
+    </div>
+    <div class="fg"><label for="tarikhP">Tarikh tandatangan penyewa</label><input id="tarikhP" type="date" data-wajib></div>
+    <details><summary><span class="e">✍️</span>Ruang tandatangan Tuan Rumah (pilihan)</summary><div class="bd">
+      <div class="sig" style="margin-top:6px"><div class="lbl">Mohammad Fauzi Bin Abdul Rahman</div><canvas id="sigT"></canvas><button class="clr" data-clear="sigT" type="button">Padam</button></div>
+      <div class="fg"><label for="tarikhT">Tarikh</label><input id="tarikhT" type="date"></div>
+    </div></details>
+    <p class="msg" id="msg2"></p>
+    <div class="btns"><button class="btn g" data-prev type="button">← Kembali</button><button class="btn p" data-next type="button">Siap ✓</button></div>
+  </section>
+
+  <!-- LANGKAH 4 -->
+  <section class="pane kad ok" data-p="3">
+    <div class="tick">✓</div>
+    <h2>Perjanjian sedia!</h2>
+    <p class="sub">Simpan sebagai PDF, kemudian hantar kepada Tuan Rumah.</p>
+    <div class="ringkas" id="ringkas"></div>
+    <div class="btns" style="flex-direction:column">
+      <button class="btn pdf" id="btnPdf" type="button">📄 Simpan / Cetak PDF</button>
+      <button class="btn wa" id="btnWa" type="button">💬 Hantar pengesahan ke WhatsApp</button>
+      <button class="btn g" data-prev type="button" style="flex:none">← Ubah maklumat</button>
+    </div>
+    <p class="nota">Selepas simpan PDF, hantar fail PDF tersebut kepada Tuan Rumah di WhatsApp.</p>
+  </section>
+</div>
+
+<!-- DOKUMEN FORMAL (cetakan) -->
+<div id="dokumen">
+  <h1>PERJANJIAN SEWA RUMAH</h1>
+  <p>Perjanjian ini dibuat pada <b class="dTarikhPerj"></b> antara:</p>
+  <p><b>Mohammad Fauzi Bin Abdul Rahman</b>, No. K/P: 701224-10-5859, yang beralamat di No. 14, Jalan 6, Rumah PKNS, Batu 6, Bangi (selepas ini disebut sebagai “Tuan Rumah”);</p>
+  <p>dan</p>
+  <p><b class="dNama"></b>, No. K/P: <b class="dIc"></b> (selepas ini disebut sebagai “Penyewa”).</p>
+  <h2>1. MAKLUMAT RUMAH SEWA</h2>
+  <p>Tuan Rumah bersetuju untuk menyewakan kepada Penyewa rumah di alamat: <b>No. 1-1-7, Apartment Sri Tanjung 1, Seksyen 7, Bandar Baru Bangi, Selangor.</b></p>
+  <h2>2. TEMPOH SEWAAN</h2>
+  <p>Tempoh sewaan adalah selama 12 bulan, bermula dari tarikh <b class="bTarikh"></b> hingga <b class="bTamat"></b>.</p>
+  <h2>3. KADAR DEPOSIT, SEWA &amp; PEMBAYARAN</h2>
+  <ul>
+    <li>Penyewa hendaklah membayar deposit sewa sebanyak <b class="bRm1"></b> (1 bulan sewa) dan <b class="bRm2"></b> sebagai deposit utiliti kepada Tuan Rumah.</li>
+  </ul>
+  <p>Deposit ini akan dipulangkan semula selepas tempoh sewaan tamat sekiranya tiada tunggakan utiliti, kerosakan atau masalah lain.</p>
+  <ul>
+    <li>Penyewa bersetuju untuk membayar sewa bulanan sebanyak <b class="bRm1"></b> kepada Tuan Rumah.</li>
+    <li>Bayaran hendaklah dibuat pada hari ke-3 setiap awal bulan melalui tunai atau pindahan bank. Butiran akaun bank akan diberikan oleh Tuan Rumah secara berasingan melalui WhatsApp.</li>
+  </ul>
+  <p>Sila nyatakan bayaran untuk bulan tertentu seperti bayaran untuk bulan Mei, Jun, Julai pada ruangan “reference” semasa transaksi.</p>
+  <p id="advP"></p>
+  <h2>4. PENJAGAAN RUMAH &amp; LARANGAN</h2>
+  <p>Penyewa hendaklah menjaga rumah dengan baik. Tidak dibenarkan:</p>
+  <ul>
+    <li>Memaku atau menebuk sebarang lubang pada dinding.</li>
+    <li>Membuat sebarang ubah suai tanpa kebenaran bertulis.</li>
+    <li>Pemasangan unit penyaman udara (aircond), tambahan pendawaian elektrik dan sebarang pemasangan lain hendaklah mendapat persetujuan Tuan Rumah terlebih dahulu.</li>
+    <li>Menyewakan semula rumah kepada pihak lain.</li>
+    <li>Penyewa bertanggungjawab memastikan rumah sentiasa dalam keadaan bersih dan teratur sepanjang tempoh sewaan.</li>
+    <li>Sebarang kerosakan pada peralatan atau struktur rumah akibat kelalaian Penyewa hendaklah diperbaiki atau diganti dengan kos ditanggung Penyewa.</li>
+  </ul>
+  <h2>5. BIL UTILITI</h2>
+  <p>Penyewa bertanggungjawab membayar semua bil utiliti seperti elektrik, air dan Indah Water sepanjang tempoh sewaan.</p>
+  <p>No. akaun TNB: 220070002407 / No. akaun Syabas: 6202291000 / No. akaun Indah Water: 11250045152<br>Penama akaun: Mohammad Fauzi Bin Abdul Rahman</p>
+  <p>Caj penyelenggaraan bangunan akan ditanggung oleh Tuan Rumah.</p>
+  <h2>6. PENAMATAN PERJANJIAN</h2>
+  <p>Jika ingin menamatkan perjanjian lebih awal, Penyewa perlu memberi notis bertulis satu (1) bulan lebih awal.</p>
+  <h2>7. PEMERIKSAAN DAN PEMULANGAN KUNCI</h2>
+  <p>Pemeriksaan rumah akan dibuat bersama sebelum keluar. Kunci hendaklah dipulangkan selepas pemeriksaan.</p>
+  <h2>8. LAIN-LAIN</h2>
+  <p>Sebarang pertikaian berkaitan perjanjian ini akan diselesaikan secara rundingan bersama secara baik antara kedua-dua pihak.</p>
+  <p style="margin-top:16px"><b>DITANDATANGANI oleh pihak-pihak seperti berikut:</b></p>
+  <div class="pal">
+    <div><b>Penyewa</b><br><img id="pImgP" alt=""><div class="gar">Nama: <b class="dNama"></b><br>Tarikh: <b class="dTarikhP"></b></div></div>
+    <div><b>Tuan Rumah</b><br><img id="pImgT" alt=""><div class="gar">Nama: <b>Mohammad Fauzi Bin Abdul Rahman</b><br>Tarikh: <b class="dTarikhT"></b><br><br><b>No. telefon untuk dihubungi:</b><br>012-2634046 (Fauzi)<br>012-6521665 (Ziela)</div></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var SEWA = 900, DEP_UTIL = 100, TEMPOH_BULAN = 12, NOMBOR_WA = '60122634046';
+  var $ = function(id){return document.getElementById(id)};
+  var all = function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+  var bulan = ['Januari','Februari','Mac','April','Mei','Jun','Julai','Ogos','September','Oktober','November','Disember'];
+  function fmt(v){ if(!v) return '—'; var p=v.split('-'); return parseInt(p[2],10)+' '+bulan[parseInt(p[1],10)-1]+' '+p[0]; }
+  function rm(n){ return 'RM'+n.toLocaleString('en-MY'); }
+  function setAll(cls,txt){ all('.'+cls).forEach(function(e){e.textContent=txt}); }
+
+  var t=new Date(), today=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+  $('tarikhPerjanjian').value=today; $('tarikhP').value=today;
+  $('cSewa').textContent=rm(SEWA);
+
+  var tamatTxt='—';
+  function update(){
+    var m=$('mula').value;
+    if(m){
+      var d=new Date(m+'T00:00:00'); d.setMonth(d.getMonth()+TEMPOH_BULAN); d.setDate(d.getDate()-1);
+      var iso=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+      tamatTxt=fmt(iso); setAll('bBulan',bulan[parseInt(m.split('-')[1],10)-1]);
+    } else { tamatTxt='—'; setAll('bBulan','—'); }
+    $('tlTamat').textContent=tamatTxt;$('tlMula').textContent=fmt(m);
+    var adv=parseFloat($('adv').value)||0, baki=Math.max(SEWA-adv,0), jumlah=baki+DEP_UTIL+SEWA;
+    var kira=rm(baki)+' + '+rm(DEP_UTIL)+' + '+rm(SEWA)+' = '+rm(jumlah);
+    $('kiraBox').innerHTML='Bayaran bersama sewa bulan pertama:<br>'+rm(baki)+(adv>0?' (baki deposit) + ':' (deposit sewa) + ')+rm(DEP_UTIL)+' (utiliti) + '+rm(SEWA)+' (sewa)<br><span class="tot">= '+rm(jumlah)+'</span>';
+    var nama=$('namaPenyewa').value.trim();
+    setAll('bTarikh',fmt(m)); setAll('bTamat',tamatTxt); setAll('bRm1',rm(SEWA)); setAll('bRm2',rm(DEP_UTIL));
+    var bln=m?bulan[parseInt(m.split('-')[1],10)-1]:'—';
+    var advTxt = adv>0
+      ? 'Penyewa telah membayar pendahuluan deposit sebanyak <b>'+rm(adv)+'</b> pada <b>'+fmt($('advTarikh').value)+'</b> dan baki deposit + deposit utiliti akan dibayar bersama dengan bulan pertama penyewaan bulan <b>'+bln+'</b>. (<b>'+kira+'</b>)'
+      : 'Deposit sewa, deposit utiliti dan sewa bulan pertama (bulan <b>'+bln+'</b>) hendaklah dibayar bersama: <b>'+kira+'</b>.';
+    $('advLi').innerHTML=advTxt; $('advP').innerHTML='* '+advTxt;
+    setAll('dNama',nama||'—'); setAll('dIc',$('icPenyewa').value||'—');
+    setAll('dTarikhPerj',fmt($('tarikhPerjanjian').value)); setAll('dTarikhP',fmt($('tarikhP').value)); setAll('dTarikhT',$('tarikhT').value?fmt($('tarikhT').value):'');
+    $('sigNamaP').textContent=nama;
+    $('ringkas').innerHTML=[['Penyewa',nama||'—'],['No. K/P',$('icPenyewa').value||'—'],['Tempoh',fmt(m)+' – '+tamatTxt],['Sewa bulanan',rm(SEWA)],['Bayar bulan pertama',rm(jumlah)],['Tarikh tandatangan',fmt($('tarikhP').value)]]
+      .map(function(r){return '<div><span>'+r[0]+'</span><b>'+r[1].replace(/</g,'&lt;')+'</b></div>'}).join('');
+  }
+  all('input').forEach(function(i){i.addEventListener('input',update)}); update();
+
+  $('icPenyewa').addEventListener('input',function(){
+    var d=this.value.replace(/\D/g,'').slice(0,12),o=d;
+    if(d.length>8)o=d.slice(0,6)+'-'+d.slice(6,8)+'-'+d.slice(8); else if(d.length>6)o=d.slice(0,6)+'-'+d.slice(6);
+    this.value=o; update();
+  });
+
+  // tandatangan
+  var pads={};
+  function setupPad(id){
+    var c=$(id),ctx,drawing=false,has=false;
+    function size(){
+      var r=c.getBoundingClientRect(); if(!r.width) return; var ratio=window.devicePixelRatio||1, img=has?c.toDataURL():null;
+      c.width=r.width*ratio; c.height=r.height*ratio; ctx=c.getContext('2d'); ctx.scale(ratio,ratio);
+      ctx.lineWidth=2.4; ctx.lineCap='round'; ctx.lineJoin='round'; ctx.strokeStyle='#0a2a6b';
+      if(img){var im=new Image(); im.onload=function(){ctx.drawImage(im,0,0,r.width,r.height)}; im.src=img;}
+    }
+    function pos(e){var r=c.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
+    c.addEventListener('pointerdown',function(e){drawing=true;has=true;c.classList.remove('ralat');c.setPointerCapture(e.pointerId);var p=pos(e);ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(p.x+.1,p.y+.1);ctx.stroke();e.preventDefault()});
+    c.addEventListener('pointermove',function(e){if(!drawing)return;var p=pos(e);ctx.lineTo(p.x,p.y);ctx.stroke();e.preventDefault()});
+    ['pointerup','pointercancel','pointerleave'].forEach(function(ev){c.addEventListener(ev,function(){drawing=false})});
+    pads[id]={size:size,clear:function(){has=false;size()},isEmpty:function(){return !has},data:function(){return has?c.toDataURL('image/png'):''}};
+  }
+  setupPad('sigP'); setupPad('sigT');
+  all('[data-clear]').forEach(function(b){b.addEventListener('click',function(){pads[b.getAttribute('data-clear')].clear()})});
+  document.addEventListener('toggle',function(){setTimeout(function(){pads.sigT.size()},0)},true);
+
+  // langkah
+  var cur=0, panes=all('.pane'), sts=all('.st');
+  function go(n){
+    cur=n; panes.forEach(function(p,i){p.classList.toggle('on',i===n)});
+    sts.forEach(function(s,i){s.classList.toggle('on',i===n);s.classList.toggle('ok',i<n)});
+    if(n===2){setTimeout(function(){pads.sigP.size()},30)}
+    if(n===3){update()}
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  function err(i,t){var m=$('msg'+i);m.textContent=t;m.style.display=t?'block':'none'}
+  function valid(n){
+    if(n===0){
+      var bad=[]; all('[data-p="0"] [data-wajib]').forEach(function(el){var s=!el.value.trim();el.classList.toggle('ralat',s);if(s)bad.push(el)});
+      if(parseFloat($('adv').value)>0 && !$('advTarikh').value){$('advTarikh').classList.add('ralat');bad.push($('advTarikh'));}
+      var ic=$('icPenyewa').value; if(ic && ic.length!==14){$('icPenyewa').classList.add('ralat'); bad.push($('icPenyewa'));}
+      if(bad.length){err(0,'Sila isi semua ruang dengan betul (No. K/P perlu 12 digit).');bad[0].scrollIntoView({behavior:'smooth',block:'center'});return false}
+      err(0,'');return true;
+    }
+    if(n===1){ if(!$('setuju').checked){$('setujuBox').classList.add('ralat');err(1,'Sila tandakan persetujuan untuk teruskan.');return false} err(1,'');return true; }
+    if(n===2){
+      var ok=true,txt=[];
+      if(pads.sigP.isEmpty()){$('sigP').classList.add('ralat');txt.push('Sila tandatangan dalam kotak.');ok=false}
+      if(!$('tarikhP').value){$('tarikhP').classList.add('ralat');txt.push('Pilih tarikh tandatangan.');ok=false}
+      err(2,txt.join(' '));return ok;
+    }
+    return true;
+  }
+  all('[data-next]').forEach(function(b){b.addEventListener('click',function(){if(valid(cur))go(cur+1)})});
+  all('[data-prev]').forEach(function(b){b.addEventListener('click',function(){go(cur-1)})});
+  all('input').forEach(function(i){i.addEventListener('input',function(){i.classList.remove('ralat')})});
+  $('setuju').addEventListener('change',function(){$('setujuBox').classList.remove('ralat')});
+  var terbuka=false;
+  $('bukaSemua').addEventListener('click',function(){terbuka=!terbuka;all('[data-p="1"] details').forEach(function(d){d.open=terbuka});this.textContent=terbuka?'Tutup semua':'Buka semua'});
+
+  function siapCetak(){
+    update();
+    [['sigP','pImgP'],['sigT','pImgT']].forEach(function(x){var d=pads[x[0]].data(),im=$(x[1]);if(d){im.src=d;im.style.display='block'}else{im.removeAttribute('src');im.style.display='block';im.style.visibility='hidden'}});
+  }
+  window.addEventListener('beforeprint',siapCetak);
+  $('btnPdf').addEventListener('click',function(){siapCetak();window.print()});
+  $('btnWa').addEventListener('click',function(){
+    var txt='Assalamualaikum, saya '+$('namaPenyewa').value.trim()+' telah membaca dan bersetuju dengan Perjanjian Sewa Rumah unit 1-1-7 Apartment Sri Tanjung 1.\n\n'
+      +'Tempoh sewaan: '+fmt($('mula').value)+' hingga '+tamatTxt+'\nTarikh tandatangan: '+fmt($('tarikhP').value)+'\n\nSaya akan hantar salinan PDF yang ditandatangani.';
+    window.open('https://wa.me/'+NOMBOR_WA+'?text='+encodeURIComponent(txt),'_blank');
+  });
+})();
+</script>
+</body>
+</html>
